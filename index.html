@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <button>Botão-1</button>
+        <button>Botão-2</button>
+        <button>Botão-3</button>
+        <button>Botão-4</button>
+        <button>Botão-5</button>
+        <label class="switch">
+            <input type="checkbox" onclick="myFunction()">
+            <span class="slider"></span>
+          </label>
+    </header>
+    <div id="container">
+      <!-- Trigger/Open The Modal -->
+        <button id="myBtn1">Open Modal</button>
+        <button id="myBtn2">Open Modal</button>
+        <button id="myBtn3">Open Modal</button>
+        <button id="myBtn4">Open Modal</button>
+        <button id="myBtn5">Open Modal</button>
+        <button id="myBtn6">Open Modal</button>
+        <button id="myBtn7">Open Modal</button>
+        <button id="myBtn8">Open Modal</button>
+        <!-- The Modal -->
+        <div id="myModal" class="modal">
+        <!-- Modal content -->
+        <div class="modal-content">
+        <span class="close">&times;</span>
+        <p><form action="submit.html">
+            <div><label>nome</label>
+                <input type="text" id="nome" oninput="mascara_nome()" maxlength="20"></div>
+            <div><label>endereço</label>
+                <input type="text" id="endereco" oninput="mascara_endereco()" maxlength="40"></div>
+            <div><label>Tel</label>
+                <input type="tel" placeholder="(31)99999-9999" id="telefone" 
+                oninput="mascara_telefone()" maxlength="14"></div>
+            <div><label>CPF</label>
+                <input type="text" id="cpf" oninput="mascara_cpf()" maxlength="14"></div>
+                <div><label>idade</label>
+                    <input type="text" id="idade" oninput="mascara_idade()" maxlength="3"></div>
+            <div><label>RG</label>
+                <input type="text" id="rg" oninput="mascara_rg()" maxlength="12"></div>
+                <div><input type="submit"></div>
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>
